@@ -18,3 +18,7 @@ M|silnik (pędnik)|`(S,M,nr,wartość)`|`(G,M,nr)`|`(R,M,nr,wartość)`
 O|wyjście mocy|`(S,O,nr,stan)`|`(G,O,nr)`|`(R,O,nr,stan)` 
 P|ciśnienie|-|`(G,P)`|`(R,P,wartość)`
 T|temperatura|-|`(G,T)`|`(R,T,wartość)`
+
+Odpowiedzi
+---
+Serwer odpowiada w formacie `(R,cośtam)`. Jeśli wystąpi błąd, to odpowiedź jest typu `(E,treść błędu)`.
