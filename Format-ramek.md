@@ -1,0 +1,20 @@
+Ramka zaczyna się `(`, kończy `)`, elementy są oddzielone `,`.
+
+Ramki jednoelementowe
+---
+`(?)` - echo. Serwer odpowiada `(R,alive)`
+
+Ramki kilkuelementowe *(na bank format się zmieni!)*
+---
+Ogólny format: `(G,x)`, `(G,x,nr)`, `(S,x,y)`, `(S,x,nr,y)`.
+`S` ustawia parametr, `G` odczytuje parametr. `x` oznacza typ parametru.
+
+x|znaczenie|zapisanie wartości|pobranie wartości|odpowiedź serwera
+---|---|---|---|---
+A|oś manipulatora|`(S,A,nr,wartość)`|`(G,A,nr)`|`(R,A,nr,wartość)`
+C|kamera|`(G,C,nr)`|`(S,C,nr, szerokość,wysokość, fps,włączona,port)`| `(R,C,nr, szerokość,wysokość, fps,włączona,port)`
+C|host streamu z kamery|`(S,C,H,adres ip)` |`(G,C,H)` | `(R,C,H,adres ip)`
+M|silnik (pędnik)|`(S,M,nr,wartość)`|`(G,M,nr)`|`(R,M,nr,wartość)` 
+O|wyjście mocy|`(S,O,nr,stan)`|`(G,O,nr)`|`(R,O,nr,stan)` 
+P|ciśnienie|-|`(G,P)`|`(R,P,wartość)`
+T|temperatura|-|`(G,T)`|`(R,T,wartość)`
