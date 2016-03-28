@@ -12,11 +12,13 @@ Ogólny format: `(G,x)`, `(G,x,nr)`, `(S,x,y)`, `(S,x,nr,y)`.
 x|znaczenie|zapisanie wartości|pobranie wartości|odpowiedź serwera
 ---|---|---|---|---
 A|oś manipulatora|`(S,A,nr,wartość)`|`(G,A,nr)`|`(R,A,nr,wartość)`
-A|wszystkie osie|`(S,A,*, pierwsza,druga, ...)`|`(G,A)`|`(R,A,*, pierwsza,druga, ...)`
+A|wszystkie osie|`(S,A,*, pierwsza,druga, ...)`|`(G,A,*)`|`(R,A,*, pierwsza,druga, ...)`
+A|prędkość osi|`(S,A,s,nr,wartość)`|`(G,A,s,nr)`|(`R,A,S,nr,wartość)`
+A|prędkość wszystkich osi|`(S,A,s,*, pierwsza, druga, ..)`|`(G,A,s,*)`|`(R,A,s,*, pierwsza, druga, ..)`
 C|kamera|`(G,C,nr)`|`(S,C,nr, szerokość,wysokość, fps,włączona,port)`| `(R,C,nr, szerokość,wysokość, fps,włączona,port)`
 C|host streamu z kamery|`(S,C,H,adres ip)` |`(G,C,H)` | `(R,C,H,adres ip)`
 M|silnik (pędnik)|`(S,M,nr,wartość)`|`(G,M,nr)`|`(R,M,nr,wartość)` 
-M|silniki|`(S,M,*, pierwszy,drugi, ..,szósty)`|`(G,M)`|`(R,M,*,pierwszy, drugi, ..,szósty)`
+M|silniki|`(S,M,*, pierwszy,drugi, ..,szósty)`|`(G,M,*)`|`(R,M,*,pierwszy, drugi, ..,szósty)`
 O|wyjście mocy|`(S,O,nr,stan)`|`(G,O,nr)`|`(R,O,nr,stan)` 
 P|ciśnienie|-|`(G,P)`|`(R,P,wartość)`
 T|temperatura|-|`(G,T)`|`(R,T,wartość)`
