@@ -2,7 +2,7 @@ Ramka zaczyna się `(`, kończy `)`, elementy są oddzielone `,`.
 
 Ramki jednoelementowe
 ---
-`(?)` - echo. Serwer odpowiada `(R,alive)`
+`(?)` - echo. Serwer odpowiada `(R,alive with <<lista serwisów>>)`, np. `(R,alive with M, A, C)`
 
 Ramki kilkuelementowe *(na bank format się zmieni!)*
 ---
