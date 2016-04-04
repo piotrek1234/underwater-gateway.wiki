@@ -30,4 +30,4 @@ S|uptime|-|`(G,S,t)`|`(R,S,t,uptime w sekundach)`
 
 Odpowiedzi
 ---
-Serwer odpowiada w formacie `(R,cośtam)`. Jeśli wystąpi błąd, to odpowiedź jest typu `(E,treść błędu)`.
+Serwer odpowiada w formacie `(R,cośtam)`. Jeśli wystąpi błąd, to odpowiedź jest typu `(E,treść błędu)`. Handler `S` będzie mocno specyficzny i będzie się jeszcze ostro zmieniał.
