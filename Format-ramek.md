@@ -22,6 +22,11 @@ M|silniki|`(S,M,*, pierwszy,drugi, ..,szósty)`|`(G,M,*)`|`(R,M,*,pierwszy, drug
 O|wyjście mocy|`(S,O,nr,stan)`|`(G,O,nr)`|`(R,O,nr,stan)` 
 P|ciśnienie|-|`(G,P)`|`(R,P,wartość)`
 T|temperatura|-|`(G,T)`|`(R,T,wartość)`
+S|tryb pracy|`(S,S,m,tryb)`|`(G,S,m)`|`(R,S,m,tryb)`
+S|reset sterownika|`(S,S,c,r)`|-|`(R,S,c,r)`
+S|zerowanie osi|`(S,S,c,z)`|-|`(R,S,c,z)`
+S|status sterownika|-|`(G,S,s)`|`(R,S,s,status)`
+S|uptime|-|`(G,S,t)`|`(R,S,t,uptime w sekundach)`
 
 Odpowiedzi
 ---
