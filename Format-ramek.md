@@ -17,6 +17,7 @@ A|prędkość osi|`(S,A,s,nr,wartość)`|`(G,A,s,nr)`|(`R,A,S,nr,wartość)`
 A|prędkość wszystkich osi|`(S,A,s,*, pierwsza, druga, ..)`|`(G,A,s,*)`|`(R,A,s,*, pierwsza, druga, ..)`
 C|kamera|`(G,C,nr)`|`(S,C,nr, szerokość,wysokość, fps,włączona,port)`| `(R,C,nr, szerokość,wysokość, fps,włączona,port)`
 C|host streamu z kamery|`(S,C,H,adres ip)` |`(G,C,H)` | `(R,C,H,adres ip)`
+C|jakość kompresji (1-100)|`(S,C,Q,jakość)` |`(G,C,Q)` | `(R,C,Q,jakość)`
 M|silnik (pędnik)|`(S,M,nr,wartość)`|`(G,M,nr)`|`(R,M,nr,wartość)` 
 M|silniki|`(S,M,*, pierwszy,drugi, ..,szósty)`|`(G,M,*)`|`(R,M,*,pierwszy, drugi, ..,szósty)`
 O|wyjście mocy|`(S,O,nr,stan)`|`(G,O,nr)`|`(R,O,nr,stan)` 
