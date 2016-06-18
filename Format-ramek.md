@@ -27,7 +27,7 @@ S|reset sterownika|`(S,S,c,r)`|-|`(R,S,c,r)`
 S|zerowanie osi|`(S,S,c,z)`|-|`(R,S,c,z)`
 S|status sterownika|-|`(G,S,s)`|`(R,S,s,status)`
 S|uptime|-|`(G,S,t)`|`(R,S,t,uptime w sekundach)`
-m|wartość pomiaru|-|`(G,m,typ,numer)`|`(R,m,typ,numer,wartość)`
+m|wartość pomiaru|-|`(G,m,typ,numer)`|`(R,m,typ, numer,wartość)`
 m|okres pomiarów|`(S,m,dt,czas w ms)`|-|(R,m,dt,czas)`
 m|offset pomiaru|`(S,m,o,typ, numer, wartość<double>)`|`(G,m,o,typ,numer)`|`(R,m,o,typ, numer,wartość)`
 m|mnożnik pomiaru|`(S,m,m,typ, numer, wartość<double>)`|`(G,m,m,typ,numer)`|`(R,m,m,typ, numer,wartość)`
