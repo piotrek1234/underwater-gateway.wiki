@@ -20,14 +20,27 @@ C|host streamu z kamery|`(S,C,H,adres ip)` |`(G,C,H)` | `(R,C,H,adres ip)`
 C|jakość kompresji (1-100)|`(S,C,Q,jakość)` |`(G,C,Q)` | `(R,C,Q,jakość)`
 M|silnik (pędnik)|`(S,M,nr,wartość)`|`(G,M,nr)`|`(R,M,nr,wartość)` 
 M|silniki|`(S,M,*, pierwszy,drugi, ..,szósty)`|`(G,M,*)`|`(R,M,*,pierwszy, drugi, ..,szósty)`
+M|punkt startowy silników|`(S,M,z,wartość)`|-|`(R,M,z,wartość)`
 O|wyjście mocy|`(S,O,nr,stan)`|`(G,O,nr)`|`(R,O,nr,stan)` 
-P|ciśnienie|-|`(G,P)`|`(R,P,wartość)`
-T|temperatura|-|`(G,T)`|`(R,T,wartość)`
 S|tryb pracy|`(S,S,m,tryb)`|`(G,S,m)`|`(R,S,m,tryb)`
 S|reset sterownika|`(S,S,c,r)`|-|`(R,S,c,r)`
 S|zerowanie osi|`(S,S,c,z)`|-|`(R,S,c,z)`
 S|status sterownika|-|`(G,S,s)`|`(R,S,s,status)`
 S|uptime|-|`(G,S,t)`|`(R,S,t,uptime w sekundach)`
+m|wartość pomiaru|-|`(G,m,typ,numer)`|`(R,m,typ,numer,wartość)`
+m|okres pomiarów|`(S,m,dt,czas w ms)`|-|(R,m,dt,czas)`
+m|offset pomiaru|`(S,m,o,typ,numer,wartość<double>)`|`(G,m,o,typ,numer)`|`(R,m,o,typ,numer,wartość)`
+m|mnożnik pomiaru|`(S,m,m,typ,numer,wartość<double>)`|`(G,m,m,typ,numer)`|`(R,m,m,typ,numer,wartość)`
+
+Pomiary
+---
+`(G,m,T,nr)` - temperatura; `0` - temperatura Raspberry Pi, `1` - temperatura sondy.
+`(G,m,A,nr)` - przechyły; `0` i `1`, nie mam pojęcia który jest w której osi.
+`(G,m,P,nr)` - ciśnienie; na razie tylko `0`.
+
+Mnożnik i offset
+---
+Wartość pomiaru będzie podawana jako `mnożnik`*`pomiar`+`offset`. Domyślnie: `mnożnik=1`, `offset=0`.
 
 Odpowiedzi
 ---
